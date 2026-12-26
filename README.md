@@ -1,7 +1,7 @@
-🌱 TERRATOTE
+🌱 **TERRATOTE**
 Pack Better. Live Greener.
 
-Digital Marketing Campaign Development | Batch 2026–28**
+**Digital Marketing Campaign Development | Batch 2026–28**
 
 1. About the Brand
 TerraTote is a hypothetical sustainable packaging brand offering customised kraft paper bags and eco-friendly packaging solutions for retailers, cafes, boutiques and environmentally conscious consumers.
